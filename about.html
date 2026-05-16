@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us | AKT Healthcare Inc.</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+:root{
+  --blue:#0a2d6f;
+  --blue-dark:#07183a;
+  --blue-mid:#123b8b;
+  --white:#fff;
+  --text:#17284a;
+  --muted:#6a7892;
+  --shadow:0 14px 40px rgba(0,0,0,.12);
+  --max:1240px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  overflow-x:hidden;
+  background:#fff;
+}
+a{text-decoration:none;color:inherit}
+.wrap{
+  width:min(var(--max),calc(100% - 32px));
+  margin:auto;
+}
+.btn-light:hover{background:var(--blue-soft)}
+    /* Header */
+    .topbar {
+      background: var(--white);
+      color: var(--blue-dark);
+      border-bottom: 1px solid #e9eef7;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex: 0 0 auto;
+    }
+
+    .logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
+      position: relative;
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .logo::before,
+    .logo::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 22px;
+      height: 4px;
+      background: var(--white);
+      border-radius: 999px;
+      transform-origin: center;
+    }
+    .logo::before { transform: translate(-50%, -50%) rotate(45deg); }
+    .logo::after { transform: translate(-50%, -50%) rotate(-45deg); }
+
+    .brand-text strong {
+      display: block;
+      font-size: 0.98rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--blue-dark);
+    }
+    .brand-text span {
+      display: block;
+      font-size: 0.8rem;
+      color: #5f6d85;
+      margin-top: 3px;
+    }
+
+    .top-info {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      line-height: 1.35;
+      color: var(--blue-dark);
+      white-space: nowrap;
+    }
+    .info-item .icon {
+      font-size: 1.03rem;
+      color: var(--blue);
+      margin-top: 1px;
+      flex: 0 0 auto;
+    }
+
+    .nav {
+      background: var(--blue-dark);
+      box-shadow: var(--shadow);
+      position: relative;
+      z-index: 20;
+    }
+
+    .nav-inner {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 18px;
+      min-height: 58px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      grid-column: 2;
+      width: 100%;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.96);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 18px 0;
+      position: relative;
+    }
+    .nav-links a.active { color: #ff6b4a; }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 12px;
+      width: 0;
+      height: 2px;
+      background: var(--white);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #ff4f2f;
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 700;
+      white-space: nowrap;
+      justify-self: end;
+      grid-column: 3;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .nav-cta:hover { transform: translateY(-1px); filter: brightness(1.04); }
+
+    .menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: transparent;
+      color: var(--white);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.05rem;
+      justify-self: end;
+      grid-column: 3;
+    }
+
+    .mobile-menu {
+      display: none;
+      padding: 8px 0 16px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 13px 14px;
+      margin-top: 8px;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 10px;
+      color: var(--white);
+      background: rgba(255,255,255,0.05);
+      font-weight: 600;
+    }
+
+/* HERO */
+.about-hero{
+  position:relative;
+  height:55vh;
+  min-height:380px;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+}
+
+.about-hero video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:0;
+}
+
+.about-hero:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(5,20,48,.84),rgba(5,20,48,.55));
+  z-index:1;
+  pointer-events:none;
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  color:#fff;
+}
+
+.hero-content h1{
+  font-size:clamp(3rem,7vw,5rem);
+  margin-bottom:12px;
+}
+
+.hero-content p{
+  max-width:700px;
+  line-height:1.8;
+  color:rgba(255,255,255,.85);
+}
+/* SECTIONS */
+.section{
+  padding:90px 0;
+}
+.section-title{
+  font-size:clamp(2rem,4vw,3rem);
+  margin-bottom:18px;
+  color:var(--blue-dark);
+}
+.section-text{
+  line-height:1.9;
+  color:var(--muted);
+  max-width:760px;
+}
+.grid-2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.card{
+  background:#fff;
+  border-radius:24px;
+  padding:40px;
+  box-shadow:var(--shadow);
+}
+.image-box img{
+  width:100%;
+  border-radius:26px;
+  box-shadow:var(--shadow);
+}
+/* VISION BANNER */
+.vision-banner{
+  position:relative;
+  padding:120px 0;
+  overflow:hidden;
+}
+
+.vision-banner video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:0;
+}
+
+.vision-banner:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(5,20,48,.78);
+  z-index:1;
+  pointer-events:none;
+}
+
+.vision-content{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  color:#fff;
+}
+
+.vision-content h2{
+  font-size:clamp(2.3rem,5vw,4rem);
+  margin-bottom:18px;
+}
+
+.vision-content p{
+  max-width:820px;
+  margin:auto;
+  line-height:1.9;
+  color:rgba(255,255,255,.88);
+}
+/* RIGHTS */
+.rights{
+  background:#f5f8ff;
+}
+.rights-box{
+  background:#fff;
+  padding:50px;
+  border-radius:28px;
+  box-shadow:var(--shadow);
+}
+.rights-list{
+  margin-top:24px;
+  display:grid;
+  gap:16px;
+}
+.rights-item{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+}
+.rights-item i{
+  color:var(--blue-mid);
+  margin-top:4px;
+}
+
+/* FOOTER STRIP */
+.footer-top-strip{
+  position:relative;
+  z-index:3;
+  margin-bottom:-18px;
+}
+.footer-top-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1.2fr;
+  background:#fff;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.footer-strip-card{
+  padding:24px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.footer-strip-icon{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:#edf4ff;
+  display:grid;
+  place-items:center;
+  color:var(--blue-mid);
+}
+
+/* FOOTER */
+.site-footer{
+  position:relative;
+  background:linear-gradient(180deg,#07183a 0%,#0a2d6f 100%);
+  color:#fff;
+  padding:90px 0 30px;
+  overflow:hidden;
+}
+.site-footer:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+  radial-gradient(circle at top left,rgba(255,255,255,.08),transparent 28%),
+  linear-gradient(to right,rgba(255,255,255,.04) 1px,transparent 1px),
+  linear-gradient(to bottom,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:auto,34px 34px,34px 34px;
+}
+.footer-grid{
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns:1.3fr 1fr 1fr;
+  gap:40px;
+}
+.footer-grid h3{
+  margin-bottom:18px;
+}
+.footer-grid p,
+.footer-grid li,
+.footer-grid a{
+  color:rgba(255,255,255,.82);
+  line-height:1.8;
+}
+.footer-links{
+  list-style:none;
+}
+.footer-bottom{
+  position:relative;
+  z-index:2;
+  border-top:1px solid rgba(255,255,255,.15);
+  margin-top:30px;
+  padding-top:18px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:14px;
+}
+.footer-bottom-links{
+  display:flex;
+  gap:18px;
+}
+
+@media(max-width:900px){
+  .grid-2,
+  .footer-grid,
+  .footer-top-grid{
+    grid-template-columns:1fr;
+  }
+  .about-hero{
+    height:48vh;
+  }
+}
+@media (max-width: 960px) {
+  .top-info { display: none; }
+  .nav-inner { grid-template-columns: 1fr auto; }
+  .nav-links,
+  .nav-cta { display: none; }
+  .menu-btn { display: inline-grid; place-items: center; }
+  .hero-inner { min-height: calc(100vh - 110px); }
+  .hero-content { padding: 42px 0 70px; }
+}
+
+@media (max-width: 640px) {
+  .wrap,
+  .hero-inner { width: min(var(--max), calc(100% - 20px)); }
+  .brand-text strong { font-size: 0.9rem; }
+  .brand-text span { font-size: 0.74rem; }
+}
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#home" aria-label="AKT Healthcare Inc. home">
+          <div class="logo" aria-hidden="true"></div>
+          <div class="brand-text">
+            <strong>AKT Healthcare Inc.</strong>
+            <span>Home healthcare & staffing services</span>
+          </div>
+        </a>
+
+        <div class="top-info">
+          <div class="info-item">
+            <span class="icon">🕒</span>
+            <div>
+              <div>Mon–Fri: 8:00am - 5:00pm</div>
+              <div>Sat–Sun: Closed</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon">📍</span>
+            <div>
+              <div>Maryland, USA</div>
+              <div>Serving local communities</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon">✉️</span>
+            <div>
+              <a href="mailto:info@akthealthcare.com">info@akthealthcare.com</a>
+              <div>Contact Us</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <div class="wrap nav-inner">
+        <div></div>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a class="active" href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="resources.html">Resources</a>
+          <a href="apply.html">Join Us</a>
+               <a href="blog.html">Blog</a>
+          <a href="testimonial.html">Testimonials</a>
+          <a href="contact.html">Contact Us</a>
+        
+        </nav>
+        <a class="nav-cta" href="#join">JOIN OUR TEAM</a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      </div>
+
+      <div class="wrap mobile-menu" id="mobileMenu">
+        <a  href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="resources.html">Resources</a>
+          <a href="apply.html">Join Us</a>
+               <a href="blog.html">Blog</a>
+          <a href="testimonial.html">Testimonials</a>
+          <a href="contact.html">Contact Us</a>
+        
+      </div>
+    </div>
+  </header>
+  <script>
+  const menuBtn = document.querySelector(".menu-btn");
+  const mobileMenu = document.querySelector(".mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("open");
+
+    const isOpen = mobileMenu.classList.contains("open");
+    menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  });
+
+  // optional: close the menu after clicking a link
+  document.querySelectorAll(".mobile-menu a").forEach(link => {
+    link.addEventListener("click", () => {
+      mobileMenu.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+</script>
+<section class="about-hero">
+  <video autoplay muted loop playsinline>
+    <source src="videos/WhatsApp Video 2026-05-16 at 5.43.20 PM.mp4" type="video/mp4">
+  </video>
+
+  <div class="wrap hero-content">
+    <h1>About AKT Healthcare</h1>
+    <p>
+      Compassionate care, trusted professionals, and client-centered healthcare services designed to support wellness, comfort, and independence.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid-2">
+    <div class="card">
+      <h2 class="section-title">Our Mission</h2>
+      <p class="section-text">
+        To provide exceptional, compassionate, and client-centered healthcare services that promote wellness, independence, and improved quality of life. We are committed to serving individuals and families with integrity, professionalism, and excellence.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80">
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:#f7faff">
+  <div class="wrap grid-2">
+    <div>
+      <h2 class="section-title">About Us</h2>
+      <p class="section-text">
+        AKT Healthcare Inc. is a Maryland-based healthcare company focused on providing professional home healthcare and healthcare staffing services. We are passionate about helping individuals maintain independence, comfort, and quality of life while receiving care in the comfort of their homes or healthcare facilities.
+        <br><br>
+        Our organization is built on compassion, integrity, professionalism, respect, and commitment to outstanding service.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80">
+    </div>
+  </div>
+</section>
+
+<section class="vision-banner">
+  <video autoplay muted loop playsinline>
+    <source src="videos/WhatsApp Video 2026-05-16 at 5.43.20 PM.mp4" type="video/mp4">
+  </video>
+
+  <div class="wrap vision-content">
+    <h2>Our Vision</h2>
+    <p>
+      To become one of Maryland’s most trusted healthcare providers known for outstanding service, compassionate care, and dependable healthcare staffing solutions that positively impact the communities we serve.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid-2">
+    <div>
+      <h2 class="section-title">Professional Care You Can Trust</h2>
+      <p class="section-text">
+        We believe healthcare should always be delivered with compassion and dignity. Our experienced caregivers, nurses, and healthcare professionals work closely with clients and families to ensure personalized support tailored to each individual’s needs.
+        <br><br>
+        Whether it’s home healthcare, skilled nursing, or healthcare staffing, AKT Healthcare Inc. remains committed to quality care and dependable service every step of the way.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80">
+    </div>
+  </div>
+</section>
+
+<section class="section rights">
+  <div class="wrap">
+    <div class="rights-box">
+      <h2 class="section-title">Patient Bill Of Rights</h2>
+
+      <p class="section-text">
+        Our organization is committed to providing quality geriatric care. It is our pledge to provide this care with respect and dignity. In keeping with this commitment, we present the following patient rights and responsibilities:
+      </p>
+
+      <div class="rights-list">
+        <div class="rights-item">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>To receive considerate and respectful care at all times.</p>
+        </div>
+
+        <div class="rights-item">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>To participate in decisions regarding healthcare treatment and services.</p>
+        </div>
+
+        <div class="rights-item">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>To privacy and confidentiality regarding medical records and care.</p>
+        </div>
+
+        <div class="rights-item">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>To be informed about available healthcare services and support options.</p>
+        </div>
+
+        <div class="rights-item">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>To voice concerns or complaints without fear of discrimination or retaliation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="footer-top-strip">
+  <div class="wrap">
+    <div class="footer-top-grid">
+      <div class="footer-strip-card">
+        <div class="footer-strip-icon"><i class="fa-solid fa-phone"></i></div>
+        <div>
+          <small>Phone Number</small>
+          <h4>+1 (410) 710-0076</h4>
+        </div>
+      </div>
+
+      <div class="footer-strip-card">
+        <div class="footer-strip-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <div>
+          <small>Location</small>
+          <h4>Owings Mills, Maryland</h4>
+        </div>
+      </div>
+
+      <div class="footer-strip-card">
+        <div class="footer-strip-icon"><i class="fa-solid fa-envelope"></i></div>
+        <div>
+          <small>Email Address</small>
+          <h4>info@akthealthcareinc.com</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>AKT Healthcare Inc.</h3>
+      <p>
+        Providing compassionate home healthcare, skilled nursing, and healthcare staffing solutions throughout Maryland with professionalism and excellence.
+      </p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Office Hours</h3>
+      <p>Monday – Friday: 8AM – 5PM</p>
+      <p>Saturday: 9AM – 2PM</p>
+      <p>Sunday: Closed</p>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>© 2026 AKT Healthcare Inc. All Rights Reserved.</p>
+
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">FAQs</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

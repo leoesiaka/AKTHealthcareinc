@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us | AKT Healthcare Inc.</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+:root{
+  --blue:#0a2d6f;
+  --blue-dark:#07183a;
+  --blue-mid:#123b8b;
+  --blue-soft:#edf4ff;
+  --white:#ffffff;
+  --text:#17284a;
+  --muted:#5f6d85;
+  --line:#dfe7f5;
+  --shadow:0 14px 34px rgba(8,31,74,.12);
+  --max:1240px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#fff;
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+button,input,textarea{font:inherit}
+.wrap{
+  width:min(var(--max),calc(100% - 32px));
+  margin:auto;
+}
+.section-title{
+  font-size:clamp(2rem,4vw,3rem);
+  line-height:1.08;
+  letter-spacing:-.04em;
+  color:var(--blue-dark);
+  margin-bottom:14px;
+}
+.section-lead{
+  color:var(--muted);
+  line-height:1.85;
+  max-width:760px;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:14px 20px;
+  border-radius:999px;
+  font-weight:700;
+  transition:transform .22s ease, background .22s ease, border-color .22s ease, color .22s ease, filter .22s ease;
+  border:1px solid transparent;
+  cursor:pointer;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{
+  background:var(--blue-mid);
+  color:#fff;
+}
+.btn-primary:hover{filter:brightness(1.06)}
+.btn-secondary{
+  background:#fff;
+  color:var(--blue-dark);
+  border-color:var(--line);
+}
+.btn-secondary:hover{
+  background:var(--blue-soft);
+  border-color:#cfe0ff;
+}
+
+.btn-light:hover{background:var(--blue-soft)}
+    /* Header */
+    .topbar {
+      background: var(--white);
+      color: var(--blue-dark);
+      border-bottom: 1px solid #e9eef7;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex: 0 0 auto;
+    }
+
+    .logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
+      position: relative;
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .logo::before,
+    .logo::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 22px;
+      height: 4px;
+      background: var(--white);
+      border-radius: 999px;
+      transform-origin: center;
+    }
+    .logo::before { transform: translate(-50%, -50%) rotate(45deg); }
+    .logo::after { transform: translate(-50%, -50%) rotate(-45deg); }
+
+    .brand-text strong {
+      display: block;
+      font-size: 0.98rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--blue-dark);
+    }
+    .brand-text span {
+      display: block;
+      font-size: 0.8rem;
+      color: #5f6d85;
+      margin-top: 3px;
+    }
+
+    .top-info {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      line-height: 1.35;
+      color: var(--blue-dark);
+      white-space: nowrap;
+    }
+    .info-item .icon {
+      font-size: 1.03rem;
+      color: var(--blue);
+      margin-top: 1px;
+      flex: 0 0 auto;
+    }
+
+    .nav {
+      background: var(--blue-dark);
+      box-shadow: var(--shadow);
+      position: relative;
+      z-index: 20;
+    }
+
+    .nav-inner {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 18px;
+      min-height: 58px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      grid-column: 2;
+      width: 100%;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.96);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 18px 0;
+      position: relative;
+    }
+    .nav-links a.active { color: #ff6b4a; }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 12px;
+      width: 0;
+      height: 2px;
+      background: var(--white);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #ff4f2f;
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 700;
+      white-space: nowrap;
+      justify-self: end;
+      grid-column: 3;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .nav-cta:hover { transform: translateY(-1px); filter: brightness(1.04); }
+
+    .menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: transparent;
+      color: var(--white);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.05rem;
+      justify-self: end;
+      grid-column: 3;
+    }
+
+    .mobile-menu {
+      display: none;
+      padding: 8px 0 16px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 13px 14px;
+      margin-top: 8px;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 10px;
+      color: var(--white);
+      background: rgba(255,255,255,0.05);
+      font-weight: 600;
+    }
+
+.contact-hero{
+  position:relative;
+  min-height:52vh;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  background:var(--blue-dark);
+}
+.contact-hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url('https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat fixed;
+  transform:scale(1.02);
+}
+.contact-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(5,20,48,.82),rgba(5,20,48,.60));
+}
+.hero-inner{
+  position:relative;
+  z-index:2;
+  width:100%;
+  text-align:center;
+  color:#fff;
+  padding:56px 0;
+}
+.hero-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.2);
+  font-size:.84rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  margin-bottom:18px;
+}
+.hero-inner h1{
+  font-size:clamp(2.4rem,5.8vw,4.8rem);
+  line-height:.98;
+  letter-spacing:-.05em;
+  margin:0 auto 14px;
+  max-width:28ch;
+}
+.hero-inner p{
+  max-width:720px;
+  margin:0 auto;
+  line-height:1.85;
+  color:rgba(255,255,255,.86);
+  font-size:1.02rem;
+}
+
+/* CONTACT GRID */
+.contact-wrap{
+  padding:90px 0;
+  background:#fff;
+}
+.contact-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:28px;
+  align-items:start;
+}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:28px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.card-pad{padding:28px}
+
+.contact-cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin-bottom:18px;
+}
+.contact-mini{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:18px;
+  box-shadow:0 10px 24px rgba(8,31,74,.07);
+  transition:transform .25s ease, border-color .25s ease, background .25s ease;
+}
+.contact-mini:hover{
+  transform:translateY(-4px);
+  border-color:#c8dbff;
+  background:var(--blue-soft);
+}
+.contact-mini i{
+  color:var(--blue-mid);
+  font-size:1.2rem;
+  margin-bottom:12px;
+  display:inline-flex;
+}
+.contact-mini strong{
+  display:block;
+  color:var(--blue-dark);
+  font-size:1rem;
+  margin-bottom:4px;
+}
+.contact-mini span{
+  color:var(--muted);
+  font-size:.92rem;
+  line-height:1.5;
+}
+
+.form-title{
+  margin:0 0 10px;
+  color:var(--blue-dark);
+  font-size:1.45rem;
+  letter-spacing:-.03em;
+}
+.form-text{
+  color:var(--muted);
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+.form{
+  display:grid;
+  gap:14px;
+}
+.row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+.field{
+  display:grid;
+  gap:8px;
+}
+.field label{
+  font-size:.92rem;
+  font-weight:700;
+  color:var(--blue-dark);
+}
+.field input,
+.field textarea,
+.field select{
+  width:100%;
+  border:1px solid #d7e2f2;
+  background:#fff;
+  color:var(--text);
+  border-radius:16px;
+  padding:14px 16px;
+  outline:none;
+  transition:border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.field input:focus,
+.field textarea:focus,
+.field select:focus{
+  border-color:#9ebcff;
+  box-shadow:0 0 0 4px rgba(18,59,139,.08);
+}
+.field textarea{
+  min-height:150px;
+  resize:vertical;
+}
+.form-note{
+  color:var(--muted);
+  font-size:.9rem;
+  line-height:1.7;
+  margin-top:6px;
+}
+.form-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:4px;
+}
+
+/* RIGHT SIDE */
+.side-stack{
+  display:grid;
+  gap:18px;
+}
+.side-visual{
+  position:relative;
+  min-height:260px;
+}
+.side-visual img{
+  width:100%;
+  height:100%;
+  min-height:260px;
+  object-fit:cover;
+  display:block;
+}
+.overlay{
+  position:absolute;
+  left:18px;
+  right:18px;
+  bottom:18px;
+  background:rgba(255,255,255,.94);
+  border:1px solid rgba(223,231,245,.96);
+  border-radius:22px;
+  padding:16px;
+  box-shadow:0 12px 28px rgba(8,31,74,.10);
+}
+.overlay strong{
+  display:block;
+  color:var(--blue-dark);
+  margin-bottom:4px;
+}
+.overlay span{
+  color:var(--muted);
+  line-height:1.6;
+  font-size:.94rem;
+}
+.hours{
+  padding:24px;
+}
+.hours h2{
+  margin:0 0 14px;
+  color:var(--blue-dark);
+  font-size:1.4rem;
+  letter-spacing:-.03em;
+}
+.hours-list{
+  list-style:none;
+  display:grid;
+  gap:12px;
+}
+.hours-list li{
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  padding:12px 14px;
+  border-radius:16px;
+  background:#f7fbff;
+  border:1px solid #e3ebf8;
+  color:var(--text);
+}
+.hours-list span{
+  color:var(--muted);
+  font-weight:600;
+}
+.map-box{
+  padding:0;
+  overflow:hidden;
+}
+.map-box iframe{
+  width:100%;
+  min-height:320px;
+  border:0;
+  display:block;
+}
+
+/* FULL WIDTH MAP UNDER BOTH COLUMNS */
+.map-wide{
+  margin-top:22px;
+  border-radius:28px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.map-wide iframe{
+  width:100%;
+  min-height:380px;
+  border:0;
+  display:block;
+}
+
+/* CTA STRIP */
+.cta-strip{
+  padding:0;
+  margin:0 0 -28px;
+  position:relative;
+  z-index:4;
+}
+.cta-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1.2fr;
+  background:#fff;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.cta-card{
+  padding:22px 24px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  border-right:1px solid #edf2fb;
+}
+.cta-card:last-child{border-right:none}
+.cta-icon{
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#edf4ff;
+  color:var(--blue-mid);
+  flex:0 0 auto;
+}
+.cta-card small{
+  display:block;
+  color:#96a4bf;
+  font-size:.78rem;
+  font-weight:700;
+  margin-bottom:2px;
+}
+.cta-card h4{
+  color:var(--blue-dark);
+  font-size:1.12rem;
+  line-height:1.18;
+}
+.cta-card .btn{
+  margin-left:auto;
+}
+
+/* FOOTER */
+.site-footer{
+  position:relative;
+  background:linear-gradient(180deg,#07183a 0%,#0a2d6f 100%);
+  color:#fff;
+  padding:120px 0 30px;
+  overflow:hidden;
+}
+.site-footer::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at top left,rgba(255,255,255,.08),transparent 28%),
+    radial-gradient(circle at bottom right,rgba(255,255,255,.06),transparent 24%),
+    linear-gradient(to right,rgba(255,255,255,.04) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:auto,auto,34px 34px,34px 34px;
+  pointer-events:none;
+  opacity:.95;
+}
+.footer-grid{
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns:1.3fr 1fr 1fr;
+  gap:40px;
+}
+.footer-grid h3{
+  margin-bottom:18px;
+  font-size:1.1rem;
+}
+.footer-grid p,
+.footer-grid li,
+.footer-grid a{
+  color:rgba(255,255,255,.82);
+  line-height:1.8;
+}
+.footer-links{
+  list-style:none;
+  display:grid;
+  gap:10px;
+}
+.footer-links a{
+  width:fit-content;
+  transition:transform .2s ease,color .2s ease;
+}
+.footer-links a:hover{
+  color:#fff;
+  transform:translateX(3px);
+}
+.footer-bottom{
+  position:relative;
+  z-index:2;
+  border-top:1px solid rgba(255,255,255,.15);
+  margin-top:30px;
+  padding-top:18px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:14px;
+}
+.footer-bottom-links{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+  .contact-grid,
+  .footer-grid,
+  .cta-grid{
+    grid-template-columns:1fr;
+  }
+  .contact-cards{
+    grid-template-columns:1fr;
+  }
+  .cta-card{
+    border-right:none;
+    border-bottom:1px solid #edf2fb;
+  }
+  .cta-card:last-child{border-bottom:none}
+}
+@media(max-width:720px){
+  .row{grid-template-columns:1fr}
+  .topbar-inner{
+    justify-content:center;
+    text-align:center;
+  }
+  .top-info{
+    display:none;
+  }
+  .contact-wrap{
+    padding:68px 0;
+  }
+  .hero-inner h1{
+    max-width:10ch;
+  }
+  .hero-inner p{
+    font-size:.98rem;
+    padding:0 4px;
+  }
+  .card-pad,
+  .hours{
+    padding:20px;
+  }
+  .footer-bottom{
+    justify-content:center;
+    text-align:center;
+  }
+  .footer-bottom-links{
+    justify-content:center;
+  }
+}
+@media (max-width: 960px) {
+  .top-info { display: none; }
+  .nav-inner { grid-template-columns: 1fr auto; }
+  .nav-links,
+  .nav-cta { display: none; }
+  .menu-btn { display: inline-grid; place-items: center; }
+  .hero-inner { min-height: calc(100vh - 110px); }
+  .hero-content { padding: 42px 0 70px; }
+}
+
+@media (max-width: 640px) {
+  .wrap,
+  .hero-inner { width: min(var(--max), calc(100% - 20px)); }
+  .brand-text strong { font-size: 0.9rem; }
+  .brand-text span { font-size: 0.74rem; }
+}
+@media (max-width: 720px){
+
+  .topbar-inner{
+    justify-content:flex-start;
+    align-items:flex-start;
+    text-align:left;
+    padding:12px 0;
+  }
+
+  .brand{
+    justify-content:flex-start;
+    align-items:center;
+    width:100%;
+  }
+
+  .brand-text{
+    text-align:left;
+  }
+
+}
+</style>
+</head>
+<body>
+
+<header>
+  <header>
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#home" aria-label="AKT Healthcare Inc. home">
+          <div class="logo" aria-hidden="true"></div>
+          <div class="brand-text">
+            <strong>AKT Healthcare Inc.</strong>
+            <span>Home healthcare & staffing services</span>
+          </div>
+        </a>
+
+        <div class="top-info">
+          <div class="info-item">
+            <span class="icon">🕒</span>
+            <div>
+              <div>Mon–Fri: 8:00am - 5:00pm</div>
+              <div>Sat–Sun: Closed</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon">📍</span>
+            <div>
+              <div>Maryland, USA</div>
+              <div>Serving local communities</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon">✉️</span>
+            <div>
+              <a href="mailto:info@akthealthcare.com">info@akthealthcare.com</a>
+              <div>Contact Us</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <div class="wrap nav-inner">
+        <div></div>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="resources.html">Resources</a>
+          <a   href="apply.html">Join Us</a>
+               <a href="blog.html">Blog</a>
+          <a href="testimonial.html">Testimonials</a>
+          <a class="active" href="contact.html">Contact Us</a>
+        
+        </nav>
+        <a class="nav-cta" href="#join">JOIN OUR TEAM</a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      </div>
+
+      <div class="wrap mobile-menu" id="mobileMenu">
+        <a  href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="resources.html">Resources</a>
+          <a href="apply.html">Join Us</a>
+               <a href="blog.html">Blog</a>
+          <a href="testimonial.html">Testimonials</a>
+          <a href="contact.html">Contact Us</a>
+        
+      </div>
+    </div>
+  </header>
+  <script>
+  const menuBtn = document.querySelector(".menu-btn");
+  const mobileMenu = document.querySelector(".mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("open");
+
+    const isOpen = mobileMenu.classList.contains("open");
+    menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  });
+
+  // optional: close the menu after clicking a link
+  document.querySelectorAll(".mobile-menu a").forEach(link => {
+    link.addEventListener("click", () => {
+      mobileMenu.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+</script>
+
+<main id="home">
+  <section class="contact-hero">
+    <div class="hero-inner wrap">
+      <div class="hero-badge"><i class="fa-solid fa-heart-pulse"></i> Contact AKT Healthcare Inc.</div>
+      <h1>We would love to hear from you</h1>
+      <p>
+        Reach out for home healthcare, skilled nursing, staffing services, career opportunities, or general questions.
+        Our team is ready to respond with care and professionalism.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact-wrap">
+    <div class="wrap">
+      <div class="contact-cards">
+        <div class="contact-mini">
+          <i class="fa-solid fa-phone"></i>
+          <strong>Phone</strong>
+          <span>+1 (410) 710-0076</span>
+        </div>
+
+        <div class="contact-mini">
+          <i class="fa-solid fa-location-dot"></i>
+          <strong>Location</strong>
+          <span>Owings Mills, Maryland, USA</span>
+        </div>
+
+        <div class="contact-mini">
+          <i class="fa-solid fa-envelope"></i>
+          <strong>Email</strong>
+          <span>info@akthealthcareinc.com</span>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <section class="card card-pad">
+          <h2 class="form-title">Send us a message</h2>
+          <p class="form-text">
+            Use the form below to request care, ask a question, or schedule a callback. We will get back to you as soon as possible.
+          </p>
+
+          <form class="form">
+            <div class="row">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input id="name" type="text" placeholder="Enter your full name" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel" placeholder="Enter your phone number" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input id="email" type="email" placeholder="Enter your email address" />
+              </div>
+              <div class="field">
+                <label for="subject">Subject</label>
+                <select id="subject">
+                  <option>General Enquiry</option>
+                  <option>Home Healthcare</option>
+                  <option>Skilled Nursing</option>
+                  <option>Healthcare Staffing</option>
+                  <option>Career Application</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell us how we can help you"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+              <a class="btn btn-secondary" href="#callback"><i class="fa-solid fa-phone-volume"></i> Request a Call Back</a>
+            </div>
+
+            <p class="form-note">
+              We respect your privacy and handle inquiries professionally and confidentially.
+            </p>
+          </form>
+        </section>
+
+        <aside class="side-stack">
+          <div class="card side-visual">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1400&q=80" alt="Healthcare professional talking with client" />
+            <div class="overlay">
+              <strong>Need immediate assistance?</strong>
+              <span>Send a message or request a callback and our team will respond promptly.</span>
+            </div>
+          </div>
+
+          <div class="card hours">
+            <h2>Office Hours</h2>
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span><strong>8:00 AM – 5:00 PM</strong></li>
+              <li><span>Saturday</span><strong>9:00 AM – 2:00 PM</strong></li>
+              <li><span>Sunday</span><strong>Closed</strong></li>
+            </ul>
+          </div>
+
+        </aside>
+      </div>
+
+      <div class="map-wide">
+        <iframe
+          title="Map placeholder"
+          src="https://www.google.com/maps?q=Owings%20Mills%2C%20Maryland&output=embed"
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip" id="callback">
+    <div class="wrap">
+      <div class="cta-grid">
+        <div class="cta-card">
+          <div class="cta-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <small>Phone Number</small>
+            <h4>+1 (410) 710-0076</h4>
+          </div>
+        </div>
+
+        <div class="cta-card">
+          <div class="cta-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <small>Location</small>
+            <h4>Owings Mills, Maryland</h4>
+          </div>
+        </div>
+
+        <div class="cta-card">
+          <div>
+            <small>Need help now?</small>
+            <h4>Request a callback and our team will reach out.</h4>
+          </div>
+          <a class="btn btn-primary" href="#home">Request Callback</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>AKT Healthcare Inc.</h3>
+      <p>
+        Providing compassionate home healthcare, skilled nursing, and healthcare staffing solutions throughout Maryland with professionalism and excellence.
+      </p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Office Hours</h3>
+      <p>Monday – Friday: 8AM – 5PM</p>
+      <p>Saturday: 9AM – 2PM</p>
+      <p>Sunday: Closed</p>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>© 2026 AKT Healthcare Inc. All Rights Reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">FAQs</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+<style>
+  @media (max-width: 640px) {
+  .contact-hero {
+    height: 320px !important;
+    min-height: 320px !important;
+    padding: 0 !important;
+    align-items: center;
+  }
+
+  .hero-inner {
+    padding: 18px 0 !important;
+  }
+
+  .hero-inner h1 {
+    font-size: clamp(1.7rem, 7vw, 2.4rem);
+    margin-bottom: 10px;
+  }
+
+  .hero-inner p {
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+}
+</style>
+</body>
+</html>
